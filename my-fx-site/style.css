@@ -1,0 +1,128 @@
+body { margin: 0; background: #0b1218; color: #ffffff; font-family: 'Helvetica Neue', sans-serif; }
+.nav-bar { background: #16212c; padding: 20px; display: flex; gap: 20px; border-bottom: 2px solid #00ffcc; }
+.nav-bar a { color: white; text-decoration: none; font-weight: bold; }
+.container { padding: 40px; max-width: 800px; margin: auto; }
+.card { background: #1a2a3a; padding: 30px; border-radius: 8px; margin-bottom: 20px; }
+.btn { background: #00ffcc; color: #0b1218; border: none; padding: 12px 24px; border-radius: 4px; font-weight: bold; cursor: pointer; }
+input { width: 100%; padding: 12px; margin: 10px 0; background: #0b1218; border: 1px solid #334155; color: white; }
+
+/* --- 共通設定（スマホ対応） --- */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f8;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* --- カードスタイル（ダッシュボード・出金・ログイン共通） --- */ .card, .dashboard-card, .login-container {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); }
+
+/* --- 金額の強調表示 --- */
+.amount-text {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 15px 0;
+}
+
+/* --- ボタンデザイン --- */
+.btn-primary, .login-btn, .withdraw-btn {
+    width: 100%;
+    padding: 16px;
+    background: #8ec65d;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+/* --- 出金画面のグリッド（金額選択ボタン） --- */
+.amount-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.amount-btn {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+    font-size: 16px;
+}
+
+.amount-btn.active {
+    border: 2px solid #a8e063;
+    background: #eafbe3;
+}
+
+/* --- 入力フィールド --- */
+.input-field {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* --- ヘッダー・メニュー --- */
+.header {
+    background: #fff;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+    font-weight: bold;
+}
+/* フォームのラベルと入力欄の調整 */
+.bank-form label {
+    font-size: 0.85rem;
+    color: #555;
+    margin-top: 15px;
+    display: block;
+}
+
+.input-field {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+/* 出金実行エリアのスタイル */
+.final-withdraw {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.withdraw-btn:disabled {
+    background: #ccc; /* 登録前はボタンをグレーにする */
+    cursor: not-allowed;
+}
+.profile-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+.profile-table th, .profile-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+.profile-table th {
+    background-color: #f4f4f4;
+    width: 30%;
+}
+
